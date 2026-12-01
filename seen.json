@@ -1,0 +1,18 @@
+{
+ "version": 3,
+ "initialized": true,
+ "seen": {},
+ "checks": {},
+ "notified": {},
+ "notified_names": [],
+ "watch": {},
+ "owners": {},
+ "queue": {},
+ "cursor": {
+  "floor_id": 89712173,
+  "floor_for": "2026-12-01T12:07:46+00:00",
+  "last_ok": "2026-12-01T15:07:46+00:00"
+ },
+ "health": {},
+ "near_miss": []
+}
